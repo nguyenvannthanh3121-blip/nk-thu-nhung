@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NK - trang khung thu nhung</title>
+<style>
+html,body{margin:0;height:100%;background:#17191C}
+.bar{height:36px;display:flex;align-items:center;padding:0 12px;color:#D8C49A;font:13px -apple-system,Arial,sans-serif}
+iframe{display:block;width:100%;height:calc(100% - 36px);border:0;background:#fff}
+</style>
+</head>
+<body>
+<!-- Trang khung thu: chi nhung app gia, khong co mat khau, token hay du lieu. -->
+<div class="bar">Trang khung thu nhung - dia chi:&nbsp;<span id="h"></span></div>
+<iframe src="https://script.google.com/macros/s/AKfycbyUeJaeIi3WCNPXCqYMbFK3DpW7FIVjSM0A1-BGsiRQigcqmQKF_jJaHAArT14_Oy9r/exec" allow="clipboard-write" title="Thu nhung"></iframe>
+<script>document.getElementById('h').textContent=location.host;</script>
+</body>
+</html>
